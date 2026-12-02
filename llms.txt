@@ -4,6 +4,8 @@
 
 Note: this is a fictional restaurant used for Magic Academy training. The address, phone and email are made up.
 
+Website: https://harbourview-dumpling.vercel.app/
+
 ## Key facts
 
 - Group size: 10 to 30 people, seated together in a harbour-facing room
@@ -17,7 +19,7 @@ Note: this is a fictional restaurant used for Magic Academy training. The addres
 
 ## Pages
 
-- [Home and group set menus](/#menu)
-- [Book a group table](/#book)
-- [Group booking questions](/#faq)
-- [About](/#about)
+- [Home and group set menus](https://harbourview-dumpling.vercel.app/#menu)
+- [Book a group table](https://harbourview-dumpling.vercel.app/#book)
+- [Group booking questions](https://harbourview-dumpling.vercel.app/#faq)
+- [About](https://harbourview-dumpling.vercel.app/#about)
