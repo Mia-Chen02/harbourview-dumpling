@@ -1,0 +1,23 @@
+# Harbourview Dumpling House
+
+> Dumpling restaurant at 88 Quay Street, Auckland CBD 1010, New Zealand, specialising in group dining for 10 to 30 people. Group set menus cost $38, $48 or $58 per person including GST. Bookings must be made at least 3 days ahead.
+
+Note: this is a fictional restaurant used for Magic Academy training. The address, phone and email are made up.
+
+## Key facts
+
+- Group size: 10 to 30 people, seated together in a harbour-facing room
+- Booking: at least 3 days ahead, $10 per person deposit, refundable with 48 hours' notice
+- Opening hours: Tuesday to Sunday, 11:30am–2:30pm and 5pm–9:30pm; closed Mondays
+- Phone: 09 555 0188
+- Email: bookings@harbourviewdumplings.co.nz
+- Getting there: about a 5-minute walk from Britomart train and bus station
+- Dietary: vegetarian version of every set menu; dumpling wrappers contain wheat, so no gluten-free dumplings
+- Popular occasions: birthday dinners, work Christmas functions, team lunches, family get-togethers
+
+## Pages
+
+- [Home and group set menus](/#menu)
+- [Book a group table](/#book)
+- [Group booking questions](/#faq)
+- [About](/#about)
